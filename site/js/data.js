@@ -4,7 +4,7 @@ window.GAME_DATA = {
   roles: [
     { title: "Mage du Terraform",         power: "Détruit et recrée toute une infra sans perdre un seul octet." },
     { title: "Paladin du Pare-feu",       power: "Ferme tous les ports. Ouvre le 443 après trois réunions." },
-    { title: "Druide du Subnet",          power: "Découpe un /16 en sous-réseaux de tête, sans calculatrice." },
+    { title: "Elias le druide du subnet",          power: "Découpe un /16 en sous-réseaux de tête, sans calculatrice." },
     { title: "Gardien du Root",           power: "Ne se connecte jamais en root. Sauf en cas d'incendie." },
     { title: "Ninja du SSH",              power: "Rebondit sur trois bastions sans taper un seul mot de passe." },
     { title: "Alchimiste du Pipeline",    power: "Transforme un push en déploiement en moins de deux minutes." },
