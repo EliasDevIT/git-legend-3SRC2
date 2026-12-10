@@ -131,3 +131,6 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Annuler un commit déjà poussé sans réécrire l'historique.
 - Empêcher toute modification directe de `main` : tout doit passer par une relecture.
 - Ajouter une cinquième statistique aux cartes.
+
+
+Nous sommes le groupe 1, composé d'Elias, Hoang-long, Louis. En classe SRC2.
